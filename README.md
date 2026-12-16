@@ -21,3 +21,7 @@
 ---
 
 A calendar-style budget that shows how much you can spend until your next payday. Everything you enter stays in your own browser. Open `index.html` to use it, and switch languages at the bottom of the menu.
+
+## 글꼴 / Font
+
+Wanted Sans를 필요한 글자만 줄여서 넣었어요. Copyright 2024 The Wanted Sans Project Authors, SIL Open Font License 1.1 (`FONT-LICENSE.txt`).
